@@ -1,0 +1,63 @@
+import type { Project } from '../types/project';
+
+export const projects: Project[] = [
+  {
+    id: 1,
+    slug: 'ai-stream-chat',
+    title: 'AI 流式对话助手平台',
+    category: 'AI 应用',
+    description: '基于 FastAPI 与 SSE 构建的 AI 流式对话应用，支持模型响应逐段返回、对话状态管理和异常提示。',
+    techs: ['Vue3', 'TypeScript', 'FastAPI', 'SSE', 'LLM API'],
+    highlights: ['实现类 ChatGPT 的流式输出体验', '封装 LLM API 调用逻辑，便于后续扩展', '前端支持 loading、错误提示和内容逐段渲染'],
+    result: '完成前后端流式对话闭环，为后续结构化输出、工具调用和 RAG 接入打下基础。',
+    image: '/prototypes/project-detail.png',
+    period: '2024.04 - 2024.05',
+    role: '前端 + 后端开发',
+  },
+  {
+    id: 2,
+    slug: 'enterprise-approval',
+    title: '企业流程审批与权限管理系统',
+    category: '企业系统',
+    description: '面向企业后台业务场景的管理系统，覆盖流程审批、角色权限、复杂表单和数据管理等功能。',
+    techs: ['Vue2', 'Element UI', 'JavaScript', '权限控制', '复杂表单'],
+    highlights: ['支持多角色权限控制', '处理复杂业务表单和流程状态', '参与需求拆解、接口联调和上线验证'],
+    result: '提升业务流程线上化程度，减少人工流转成本。',
+    image: '/prototypes/home.png',
+    period: '2023.05 - 2023.10',
+    role: '前端开发',
+  },
+  {
+    id: 3,
+    slug: 'structured-output',
+    title: '结构化输出与结果校验系统',
+    category: 'AI 应用',
+    description: '基于大模型结构化输出能力，实现稳定的 JSON 格式返回、字段校验和前端可视化展示。',
+    techs: ['FastAPI', 'Pydantic', 'LLM API', 'JSON Schema'],
+    highlights: ['使用 Pydantic 定义数据结构', '对模型返回结果进行字段校验', '前端展示结构化解析结果'],
+    result: '提升模型输出的可控性，降低前端解析异常。',
+    image: '/prototypes/projects.png',
+    period: '2024.05 - 2024.06',
+    role: 'AI 应用开发',
+  },
+  {
+    id: 4,
+    slug: 'rag-knowledge-base',
+    title: '知识库问答 RAG 原型系统',
+    category: '学习实践',
+    description: '基于 RAG 思路构建的知识库问答原型，探索文档检索、上下文增强和大模型生成的结合。',
+    techs: ['Python', 'FastAPI', 'RAG', '向量数据库', 'LLM API'],
+    highlights: ['支持文档检索', '支持上下文注入', '支持知识问答生成'],
+    result: '完成 RAG 基础链路验证，为后续文档问答系统扩展做准备。',
+    image: '/prototypes/skills.png',
+    period: '2024.06 - 2024.07',
+    role: '原型开发',
+  },
+];
+
+export const projectCategories = [
+  { label: '全部项目', value: 'all' },
+  { label: 'AI 应用', value: 'AI 应用' },
+  { label: '企业系统', value: '企业系统' },
+  { label: '学习实践', value: '学习实践' },
+] as const;
